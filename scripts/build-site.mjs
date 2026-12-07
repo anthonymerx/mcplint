@@ -23,13 +23,13 @@ const NAV = (active) => `
   <a href="./index.html" style="color:${active === 'poisoned' ? '#35d0ba' : '#8b98a5'}">poisoned fixture</a>
   <a href="./good.html" style="color:${active === 'good' ? '#35d0ba' : '#8b98a5'}">well-behaved fixture</a>
   <a href="./incomplete.html" style="color:${active === 'incomplete' ? '#35d0ba' : '#8b98a5'}">incomplete collection</a>
-  <a href="https://github.com/antonsoo/mcplint" style="margin-left:auto;color:#8b98a5">source &#8594;</a>
+  <a href="https://github.com/anthonymerx/mcplint" style="margin-left:auto;color:#8b98a5">source &#8594;</a>
 </nav>`;
 
 // The report's own <title> names the linted command; the published demo gets a
 // descriptive title plus link-preview metadata instead.
-const SITE_URL = 'https://antonsoo.github.io/mcplint/';
-const OG_IMAGE = 'https://raw.githubusercontent.com/antonsoo/mcplint/main/docs/assets/og.png';
+const SITE_URL = 'https://anthonymerx.github.io/mcplint/';
+const OG_IMAGE = 'https://raw.githubusercontent.com/anthonymerx/mcplint/main/docs/assets/og.png';
 const DESCRIPTION =
   "Lint your MCP server's tools the way the model sees them: token cost, clarity, and hidden instructions.";
 const HEAD = (title) => `
