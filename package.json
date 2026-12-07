@@ -23,13 +23,13 @@
   ],
   "author": "Anthony Mercer",
   "license": "MIT",
-  "homepage": "https://antonsoo.github.io/mcplint/",
+  "homepage": "https://anthonymerx.github.io/mcplint/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/antonsoo/mcplint.git"
+    "url": "git+https://github.com/anthonymerx/mcplint.git"
   },
   "bugs": {
-    "url": "https://github.com/antonsoo/mcplint/issues"
+    "url": "https://github.com/anthonymerx/mcplint/issues"
   },
   "publishConfig": {
     "access": "public"

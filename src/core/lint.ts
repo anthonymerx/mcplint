@@ -39,7 +39,7 @@ export function lint(target: LintTarget, config: ResolvedConfig): LintResult {
           detail: err instanceof Error ? `${err.name}: ${err.message}` : String(err),
           suggestion:
             'Treat the server as unverified for this rule. The metadata is malformed in a way the rule did not expect; ' +
-            'fix the metadata, or report the input at https://github.com/antonsoo/mcplint/issues.'
+            'fix the metadata, or report the input at https://github.com/anthonymerx/mcplint/issues.'
         }
       ];
     }

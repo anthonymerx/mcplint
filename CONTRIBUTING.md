@@ -3,7 +3,7 @@
 ## Setup
 
 ```sh
-git clone https://github.com/antonsoo/mcplint.git
+git clone https://github.com/anthonymerx/mcplint.git
 cd mcplint
 npm install
 ```

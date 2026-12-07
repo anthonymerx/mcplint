@@ -48,7 +48,7 @@ strings are actually intended. The linter cannot decide which representation
 the tool implementation expects and does not rewrite the schema.
 
 Do not infer a runtime privacy or generation failure from metadata alone. The
-[retained native example](https://github.com/antonsoo/mcplint/tree/main/studies/finite-choices) records four
+[retained native example](https://github.com/anthonymerx/mcplint/tree/main/studies/finite-choices) records four
 such contradictions in three public registry definitions. Independent
 validators reject every offered value, but no generation tool was called.
 

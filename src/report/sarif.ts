@@ -16,7 +16,7 @@ export function renderSarif(result: LintResult): string {
         tool: {
           driver: {
             name: 'mcplint',
-            informationUri: 'https://github.com/antonsoo/mcplint',
+            informationUri: 'https://github.com/anthonymerx/mcplint',
             version: VERSION,
             rules: allRules
               .filter((r) => rulesUsed.has(r.id))
@@ -24,7 +24,7 @@ export function renderSarif(result: LintResult): string {
                 id: r.id,
                 shortDescription: { text: r.summary },
                 fullDescription: { text: r.rationale },
-                helpUri: `https://github.com/antonsoo/mcplint/blob/main/docs/rules/${ruleSlug(r.id)}.md`,
+                helpUri: `https://github.com/anthonymerx/mcplint/blob/main/docs/rules/${ruleSlug(r.id)}.md`,
                 properties: { category: r.category }
               }))
           }
