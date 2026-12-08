@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 const REGISTRY = 'https://registry.smithery.ai';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const CACHE = join(HERE, 'cache');
-const AGENT = 'mcplint-registry-census (+https://github.com/antonsoo/mcplint)';
+const AGENT = 'mcplint-registry-census (+https://github.com/anthonymerx/mcplint)';
 // Two views of the listing: its default ranking (by use), and the verified servers.
 const VIEWS = { 'most used': '', verified: 'is:verified' };
 

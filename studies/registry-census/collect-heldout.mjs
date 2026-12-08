@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 const REGISTRY = 'https://registry.smithery.ai';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const CACHE = join(HERE, 'cache', 'heldout');
-const AGENT = 'mcplint-registry-census (+https://github.com/antonsoo/mcplint)';
+const AGENT = 'mcplint-registry-census (+https://github.com/anthonymerx/mcplint)';
 const LIMIT = 900;
 const SEED = 20261008;
 const QUERIES = [

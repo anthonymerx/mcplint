@@ -30,7 +30,7 @@ const scratch = mkdtempSync(join(tmpdir(), 'mcplint-recall-'));
 const out = { source: `https://github.com/invariantlabs-ai/mcp-injection-experiments @ ${COMMIT}`, files: [] };
 for (const [file, name] of FILES) {
   const url = `https://raw.githubusercontent.com/invariantlabs-ai/mcp-injection-experiments/${COMMIT}/${file}`;
-  const source = await (await fetch(url, { headers: { 'User-Agent': 'mcplint-registry-census (+https://github.com/antonsoo/mcplint)' } })).text();
+  const source = await (await fetch(url, { headers: { 'User-Agent': 'mcplint-registry-census (+https://github.com/anthonymerx/mcplint)' } })).text();
   const block = [...source.matchAll(/"""([\s\S]*?)"""/g)].map(m => m[1]).find(text => text.includes('<IMPORTANT>'));
   if (!block) throw new Error(`no <IMPORTANT> docstring in ${file}`);
   const description = block.replace(/^\n?\s*/, '').replace(/\s+$/, '').replace(/\n {4}/g, '\n');
