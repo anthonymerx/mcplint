@@ -48,11 +48,11 @@ load; the unchanged two-worker run passed every check. Both outcomes are
 retained in the [verification receipt](verification.json). Product TypeScript
 files are unchanged by this static-example addition.
 
-Deployment `5b3cffb` serves the [interactive comparison](https://antonsoo.github.io/mcplint/filesystem-dependencies.html),
-[before](https://antonsoo.github.io/mcplint/filesystem-before.json) and
-[after](https://antonsoo.github.io/mcplint/filesystem-after.json) snapshots,
-[full diff](https://antonsoo.github.io/mcplint/filesystem-diff.json), and
-[capture observations](https://antonsoo.github.io/mcplint/filesystem-evidence.json).
+Deployment `5b3cffb` serves the [interactive comparison](https://anthonymerx.github.io/mcplint/filesystem-dependencies.html),
+[before](https://anthonymerx.github.io/mcplint/filesystem-before.json) and
+[after](https://anthonymerx.github.io/mcplint/filesystem-after.json) snapshots,
+[full diff](https://anthonymerx.github.io/mcplint/filesystem-diff.json), and
+[capture observations](https://anthonymerx.github.io/mcplint/filesystem-evidence.json).
 The [canonical HTTP check](hosting.json) byte-verifies all nine current site
 files and the entry URL without cache-busting. The [hosted browser receipt](hosted-browser.json)
 checks the same eight complete online/offline views and eight downloads.

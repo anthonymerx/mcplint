@@ -102,7 +102,7 @@ build. The installed CLI passes the eight controlled workflows on both
 run from the installed executable. This is source and local-package evidence;
 the npm version remains unchanged.
 
-The source and [hosted static reports](https://antonsoo.github.io/mcplint/)
+The source and [hosted static reports](https://anthonymerx.github.io/mcplint/)
 are now published. The [publication receipt](publication.json) checks pinned
 source files and all three served HTML files against the verified build.
 Chromium and Firefox inspect the findings, no-findings and incomplete-audit

@@ -18,7 +18,7 @@ This does **not** establish that the whole tool is uncallable, that generation
 fails, or that private content becomes public. No generation tool was called.
 The linter cannot choose the representation the implementation intends.
 
-[Open the offline report](https://antonsoo.github.io/mcplint/enum-choices.html)
+[Open the offline report](https://anthonymerx.github.io/mcplint/enum-choices.html)
 and inspect the [rule and its limits](../../docs/rules/schema-enum-type.md).
 The public report contains all six original tool definitions; the focused CLI
 replay contains the three tools in the table.
